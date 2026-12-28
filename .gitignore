@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.vscode/
+.theia/
+.idea/
+.DS_Store
+*.log
+*.zip
